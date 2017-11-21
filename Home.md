@@ -8,19 +8,9 @@ Két chống cháy được sản xuất trên đây chuyền công nghệ hiệ
 
 Két chống cháy được sản xuất bởi công nghệ tiên tiến nhất thời điểm hiện tại. Nó sử dụng công nghệ chế tạo bằng cách đúc nguyên khối trên máy dập. 
 
-Dòng két bạc này là sản phẩm được sản xuất theo tiêu chuẩn quốc tế. Chất lượng đáp ứng tiêu chuẩn sử dụng trong ngân hàng và an toàn phòng chống cháy nổ.
-
-Với thiết kế đẹp mắt cùng với đa dạng về mẫu mã kiểu dáng cũng như trang nhã về mầu sắc. Két chống cháy hiệ nay phù hợp với nhiều mục đích sử dụng khác nhau.
-
 ![hình ảnh sản phẩm Két sắt văn phòng KS80DB - Sereis E Việt Nam](https://ketsathanoi.com/public/source/ket-sat-van-phong/KS80DB-SE-VN/1370/KS80DB-Series-E-VietNam(1).jpg)
 
-Thông thường két chống cháy được sản xuất bằng chất liệu thép đúc nguyên khối với đặc tính siêu cường, siêu cứng. Nó có kết cấu bền chắc và rất kiên cố. Khả năng chịu được nhiệt độ cao trong khoảng thời gian dài sẽ đảm bảo độ an toàn cho tài sản bên trong két.
-
-Ngoài ra két chống cháy KCC được áp dụng công nghệ sơn tĩnh điện, giúp cho lớp sơn trở lên sáng bóng mịn màng.
-
-Công nghệ cao cấp làm cho chiếc két sắt này luôn bóng đẹp bền mầu và không bị trầy xước trong thời gian dài sử dụng.
-
-Hiện nay két chống cháy có các loại khóa như Khóa cơ, Điện tử, Vân tay, Đổi mã, Chìa bi, chống sao chép và hầu hết các loại này thường được làm khung treo cánh cửa bên ngoài.
+Thông thường két chống cháy được sản xuất bằng chất liệu thép đúc nguyên khối với đặc tính siêu cường, siêu cứng. Nó có kết cấu bền chắc và rất kiên cố. Khả năng chịu được nhiệt độ cao trong khoảng thời gian dài sẽ đảm bảo độ an toàn cho tài sản bên trong két. 
 
 Kết nối với chúng tôi trên linkedin: [https://www.linkedin.com/company/ketsathanoicom/](https://www.linkedin.com/company/ketsathanoicom/)
 

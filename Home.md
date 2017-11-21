@@ -20,6 +20,20 @@ Có thể nói rằng két văn phòng chống cháy hiện nay đã có mặt t
 
 >> [Các mẫu két mini chống cháy](https://bitbucket.org/ketsathanoi/ket-sat-ha-noi/wiki/Home)
 
+Chọn két sắt chống cháy an toàn nhất
+Két chống cháy luôn là giải pháp tốt nhất cho bạn để giữ tài sản của bạn hoặc tài liệu quan trọng. Vậy làm thế nào để chọn loại két chống cháy thực sự chất lượng? Những lời khuyên sau đây sẽ giúp bạn thực hiện sự lựa chọn đúng khi mua một két an toàn.
+
+Dựa trên độ dày và trọng lượng của tủ hồ sơ chống cháy
+Độ dày sẽ có rất nhiều ảnh hưởng đến khả năng chịu lửa. Điều này là do khi bạn sử dụng két an toàn cho giấy hoặc tiền mặt, bạn sẽ không bị ảnh hưởng nhiều. Độ dày tiêu chuẩn bạn nên chọn là từ 0,4 đến 0,6 cm
+
+
+Mua một két an toàn với kích thước hợp lý sẽ mang lại cho bạn sự bảo mật cao
+
+Với trọng lượng, hữu ích nhất là chọn kích cỡ lớn. Bởi vì kích thước nhỏ có nhiều khả năng bị bao quanh bởi lửa và nhiều khả năng bị hư hỏng. Kích thước lớn bởi vì sẽ có một lỗ rỗng bên trong rất rộng giúp tránh tác động của lửa.
+
+Vật liệu của két chống cháy có khả năng chống nóng
+Thực tế là không có an toàn là không thể không có lửa, bởi vì với bản chất của sắt nó cũng bao gồm các hợp chất dễ cháy khác. Chữa cháy ở đây chủ yếu được thiết kế để cách nhiệt. Và nó chỉ có thể chịu được 1000 độ Celsius trong 1-2 giờ và hơn 1000 độ có thể cháy.
+
 ## Dòng két mini thông thường sẽ không có ngăn kéo di động bên trong mà chỉ có một khoang duy nhất.
 
 Các dòng két có dung tích lớn hơn thường được sử dụng trong các văn phòng công ty và nhà xưởng. Ít người mua két chống cháy có dung tích lớn để sử dụng trong hộ gia đình vì nó sẽ chiếm diện tích nhiều hơn.

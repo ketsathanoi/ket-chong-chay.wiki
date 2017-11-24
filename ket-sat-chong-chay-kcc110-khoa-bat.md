@@ -37,38 +37,25 @@ Liên hệ 0982770404
 
 ![két sắt chống cháy kcc110 khóa bát](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc110/khoa-bat/ket-sat-chong-chay-kcc-110-khoa-bat-4.jpg)
 
-Sản phẩm
+Sản phẩm 
 
-Tủ Hồ Sơ
-
-Tủ Bảo Mật
-
-Két An Toàn
-
-Két Khách Sạn
-
-Két Chống Cháy
-
-Két Vân Tay
-
-Két Cách Đúc
-
+Tủ Hồ Sơ /
+Tủ Bảo Mật /
+Két An Toàn /
+Két Khách Sạn /
+Két Chống Cháy /
+Két Vân Tay /
+Két Cách Đúc /
 Két Ngân Hàng
 
-Hỗ trợ khách hàng
-
-Chính sách đổi trả
-
-Phương thức thanh toán
-
-Phương thức bảo hành
-
+Hỗ trợ khách hàng /
+Chính sách đổi trả /
+Phương thức thanh toán /
+Phương thức bảo hành /
 Vận chuyển và giao hàng
 
 Hệ thống đại lý
 
-Các Showroom Miền Bắc
-
-Các Showroom Miền Trung
-
-Các Showroom Miền Nam
+Các Showroom Miền Bắc / 
+Các Showroom Miền Trung /
+Các Showroom Miền Nam /

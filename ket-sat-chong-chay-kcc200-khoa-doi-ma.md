@@ -1,8 +1,8 @@
 # Két sắt chống cháy kcc200 DM
 
-* [Két sắt chống cháy kcc200 khóa đổi mã]()
-* [Két sắt chống cháy kcc200 khoá đổi mã và vân tay]()
-* [Két sắt chống cháy kcc200 khóa vân tay và hai chìa khóa]()
+* [Két sắt chống cháy kcc200 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc200-khoa-doi-ma)
+* [Két sắt chống cháy kcc200 khóa đổi mã và vân tay](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc200-khoa-doi-ma-va-van-tay)
+* [Két sắt chống cháy kcc200 khóa vân tay và hai chìa khóa](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc200-khoa-van-tay-va-hai-chia-khoa)
 
 Model	[Két sắt chống cháy kcc200 khóa đổi mã](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-kcc200-dm)
 

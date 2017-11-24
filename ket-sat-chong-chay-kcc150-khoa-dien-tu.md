@@ -1,8 +1,8 @@
 # Két sắt két bạc chống cháy kcc150 khóa điện tử
 
-*[Két sắt chống cháy kcc150 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-doi-ma/)
-*[Két sắt chống cháy kcc150 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-dien-tu)
-*[Két sắt chống cháy kcc150 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-co) 
+* [Két sắt chống cháy kcc150 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-doi-ma/)
+* [Két sắt chống cháy kcc150 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-dien-tu)
+* [Két sắt chống cháy kcc150 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-co) 
 
 
 Model	[Két sắt chống cháy kcc150 khóa điện tử](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-kcc150-dt)

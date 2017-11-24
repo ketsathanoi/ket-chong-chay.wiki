@@ -2,7 +2,7 @@
 
 Model: [két sắt chống cháy kcc38 khóa cơ](https://ketsathanoi.com/chi-tiet/ket-sat-ket-bac-chong-chay-kcc38-khoa-co)
 
-* [Két chống cháy kcc38 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-chong-chay-38-khoa-co/)
+* [Két chống cháy kcc38 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-38-khoa-co/)
 * [Két chống cháy kcc41 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc-41-khoa-co)
 * [Két chống cháy kcc41 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc-41-khoa-dien-tu/)
 

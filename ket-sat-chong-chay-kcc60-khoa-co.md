@@ -2,9 +2,10 @@
 
 Model	[két sắt chống cháy KCC60 khóa cơ](https://ketsathanoi.com/chi-tiet/ket-sat-ket-bac-chong-chay-kcc60-khoa-co)
 
-* [két sắt chống cháy KCC60 khóa cơ]()
-* [két sắt chống cháy KCC60 khóa điên tử]()
-* [két sắt chống cháy KCC60 khóa đổi mã]()
+* [két sắt chống cháy KCC60 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc60-khoa-co)
+* [két sắt chống cháy KCC60 khóa điên tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc60-khoa-dien-tu)
+* [két sắt chống cháy KCC60 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc60-khoa-doi-ma)
+
 Trọng lượng	60 ± 10kg
 
 Kích thước ngoài	375 * 455 * 360

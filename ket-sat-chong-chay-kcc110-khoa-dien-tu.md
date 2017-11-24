@@ -1,11 +1,11 @@
 # Két sắt Chống Cháy KCC110 khóa điện tử
 
-Model	[Két sắt Chống Cháy KCC110 khóa điện tử](https://ketsathanoi.com/chi-tiet/ket-chong-chay-kcc110-dt-dong)
+* [Két sắt Chống Cháy KCC110 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-co)
+* [Két sắt Chống Cháy KCC110 khóa bát](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-bat)
+* [Két sắt Chống Cháy KCC110 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-dien-tu)
+* [Két sắt Chống Cháy KCC110 khóa vân tay](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-van-tay)
 
-* [Két sắt Chống Cháy KCC110 khóa điện tử]()
-* [Két sắt Chống Cháy KCC110 khóa cơ]()
-* [Két sắt Chống Cháy KCC110 khóa bát]()
-* [Két sắt Chống Cháy KCC110 khóa vân tay]()
+Model	[Két sắt Chống Cháy KCC110 khóa điện tử](https://ketsathanoi.com/chi-tiet/ket-chong-chay-kcc110-dt-dong)
 
 Trọng lượng	85 ± 10kg
 

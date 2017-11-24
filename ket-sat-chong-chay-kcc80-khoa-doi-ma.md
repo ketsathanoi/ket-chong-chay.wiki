@@ -2,9 +2,9 @@
 
 Model	[két sắt chống cháy kcc80 khóa đổi mã](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-kcc-80-dm)
 
-* [két sắt chống cháy kcc80 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-chong-chay-kcc80-khoa-doi-ma)
-* [két sắt chống cháy kcc80 khóa đổi điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-chong-chay-kcc80-khoa-dien-tu)
-* [két sắt chống cháy kcc80 khóa đổi khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-chong-chay-kcc80-khoa-co)
+* [két sắt chống cháy kcc80 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc80-khoa-doi-ma)
+* [két sắt chống cháy kcc80 khóa đổi điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc80-khoa-dien-tu)
+* [két sắt chống cháy kcc80 khóa đổi khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc80-khoa-co)
 
 Trọng lượng	70 ± 10kg
 

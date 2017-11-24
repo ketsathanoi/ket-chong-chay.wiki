@@ -1,8 +1,6 @@
 # Két sắt chống cháy kcc 110 KC
 
-Model	[Két sắt Chống Cháy KCC110 khóa vân tay](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-kcc-110-van-tay)
-
-* [Két sắt Chống Cháy KCC110 khóa cơ]()
+* [Két sắt Chống Cháy KCC110 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-co)
 * [Két sắt Chống Cháy KCC110 khóa bát](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-bat)
 * [Két sắt Chống Cháy KCC110 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-dien-tu)
 * [Két sắt Chống Cháy KCC110 khóa vân tay](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-van-tay)

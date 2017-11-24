@@ -3,7 +3,7 @@
 * [Két Sắt Chống Cháy KCC110 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc110-khoa-doi-ma/)
 * [Két Sắt Chống Cháy KCC120 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc120-khoa-doi-ma/)
 * [Két Sắt Chống Cháy KCC120 khóa đổi mã cánh xanh](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc120-khoa-doi-ma-canh-xanh/)
-* [Két Sắt Chống Cháy KCC120 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc120-khoa-dien-tu/)
+* [Két Sắt Chống Cháy KCC120 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc-120-khoa-dien-tu/)
 
 Model	[Két Sắt Chống Cháy KCC120 khóa điện tử](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-kcc120-dt)
 

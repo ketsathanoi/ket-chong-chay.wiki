@@ -1,11 +1,11 @@
-# Két sắt két bạc chống cháy kcc150 khóa đổi mã
+# Két sắt két bạc chống cháy kcc150 khóa điện tử
 
 *[Két sắt chống cháy kcc150 khóa đổi mã](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-doi-ma/)
-*[Két sắt chống cháy kcc150 khóa điện tử]()
-*[Két sắt chống cháy kcc150 khóa cơ]() 
+*[Két sắt chống cháy kcc150 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-dien-tu)
+*[Két sắt chống cháy kcc150 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc150-khoa-co) 
 
 
-Model	[Két sắt chống cháy kcc150 khóa đổi mã](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-kcc150-khoa-doi-ma)
+Model	[Két sắt chống cháy kcc150 khóa điện tử](https://ketsathanoi.com/chi-tiet/ket-sat-chong-chay-kcc150-dt)
 
 Trọng lượng	130 ± 10kg
 
@@ -27,19 +27,20 @@ Bảo hành	36 Tháng
 Giá	
 Liên hệ 0982770404 
 
-## Hình ảnh sản phẩm két sắt chống cháy kcc150 khóa đổi mã
+## Hình ảnh sản phẩm két sắt chống cháy kcc150 khóa điện tử
 
-![két sắt chống cháy kcc150 khóa đổi mã](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dm/ket-sat-an-toan-kcc-150-doi-ma-11.jpg)
+![két sắt chống cháy kcc150 khóa điện tử](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dt/ket-sat-chong-chay-kcc-150-den-dien-tu-18.jpg)
 
-![két sắt chống cháy kcc150 khóa đổi mã](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dm/ket-sat-an-toan-kcc-150-doi-ma-28.jpg)
+![két sắt chống cháy kcc150 khóa điện tử](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dt/ket-sat-chong-chay-kcc-150-den-dien-tu-28.jpg)
 
-![két sắt chống cháy kcc150 khóa đổi mã](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dm/ket-sat-an-toan-kcc-150-doi-ma-36.jpg)
+![két sắt chống cháy kcc150 khóa điện tử](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dt/ket-sat-chong-chay-kcc-150-den-dien-tu-32.jpg)
 
-![két sắt chống cháy kcc150 khóa đổi mã](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dm/ket-sat-an-toan-kcc-150-doi-ma-49.jpg)
+![két sắt chống cháy kcc150 khóa điện tử](https://ketsathanoi.com/public/source/ket-sat-chong-chay/kcc150/dt/ket-sat-chong-chay-kcc-150-den-dien-tu-42.jpg)
 
 ## Thông tin sản phẩm
 
-Két sắt két bạc chống cháy kcc150 khóa đổi mã
+Két sắt két bạc chống cháy kcc150 khóa điện tử
+
 Mã sản phẩm: Fire Safe
 
 Trạng thái: Còn hàng
@@ -48,7 +49,7 @@ Trạng thái: Còn hàng
 
 - Chest lửa có một hệ thống báo động, chống trộm khi di chuyển hoặc một lực lượng lớn ảnh hưởng trong bể.
 
-- Két sắt két bạc chống cháy kcc150 khóa đổi mã có thể được chôn trong tường.
+- Két sắt két bạc chống cháy kcc150 khóa điện tử có thể được chôn trong tường.
 
 - Chống cháy có hệ thống an ninh cao (sử dụng nhiều dấu vân tay của một hoặc nhiều người, hệ thống đóng tự động trong trường hợp đi sai 3 lần ...)
 
@@ -67,4 +68,4 @@ Chống cháy cao, ~ 1000 độ C trong vòng 60 phút.
 Bản lề an toàn thép, cửa với 08 móc bằng thép không rỉ.
 Thiết kế thông minh, bao gồm hai khoang lớn, cả hai ngăn có một ngăn di động để chứa kích thước của khoang cho phù hợp với mục đích sử dụng của chủ sở hữu. Và 01 ngăn kéo trên có khóa với chìa khóa an toàn.
 
-Két sắt két bạc chống cháy kcc150 khóa đổi mã gắn kết Khóa Hệ thống: Bao gồm 01 cơ chế khóa, tinh vi, bền, rắn, có thể thay đổi mã theo sở thích của khách hàng. 01 khoá khóa bảo mật; 01 tay cầm bên ngoài an toàn, an toàn để sử dụng.
+Két sắt két bạc chống cháy kcc150 khóa điện tử gắn kết Khóa Hệ thống: Bao gồm 01 cơ chế khóa, tinh vi, bền, rắn, có thể thay đổi mã theo sở thích của khách hàng. 01 khoá khóa bảo mật; 01 tay cầm bên ngoài an toàn, an toàn để sử dụng.

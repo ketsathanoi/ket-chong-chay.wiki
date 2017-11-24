@@ -3,6 +3,7 @@
 Model [két sắt chống cháy KCC 41 khóa điện tử](https://ketsathanoi.com/chi-tiet/ket-sat-ket-bac-chong-chay-kcc41-khoa-dien-tu)
 * [Két chống cháy kcc 41 khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc-41-khoa-co)
 * [Két chống cháy kcc 41 khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-chong-chay-kcc-41-khoa-dien-tu/)
+
 Trọng lượng 40 ± 10kg
 
 Kích thước ngoài 395 * 410 * 350

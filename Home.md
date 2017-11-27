@@ -18,7 +18,7 @@ Kết nối với chúng tôi trên linkedin: [https://www.linkedin.com/company/
 
 Có thể nói rằng két văn phòng chống cháy hiện nay đã có mặt trong hầu hết các gia đình, công ty. Nó đảm bảo an toàn cho tài sản cũng như các hồ sơ quan trọng của bạn. Két chống cháy với công nghệ bảo mật khác nhau đem lại những tiện ích rõ ràng cho người tiêu dùng.
 
->> [Các mẫu két mini chống cháy](https://bitbucket.org/ketsathanoi/ket-sat-ha-noi/wiki/Home)
+>> [Các mẫu két mini chống cháy](https://bitbucket.org/ketsathanoi/ket-sat-chong-chay/wiki/Home)
 
 Chọn két sắt chống cháy an toàn nhất
 Két chống cháy luôn là giải pháp tốt nhất cho bạn để giữ tài sản của bạn hoặc tài liệu quan trọng. Vậy làm thế nào để chọn loại két chống cháy thực sự chất lượng? Những lời khuyên sau đây sẽ giúp bạn thực hiện sự lựa chọn đúng khi mua một két an toàn.

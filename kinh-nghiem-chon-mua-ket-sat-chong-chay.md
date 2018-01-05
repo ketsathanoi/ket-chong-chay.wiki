@@ -3,6 +3,10 @@ Kinh nghiệm chọn mua két sắt két bạc chống cháy
 Để đảm bảo an toàn cho tài sản, giấy tờ khi hỏa hoạn, việc mua một chiếc két sắt chống cháy là giải pháp hiệu quả cho các công ty. Các [kinh nghiệm chọn mua két sắt chống cháy](https://ketsathanoi.com/tin-tuc/kinh-nghiem-chon-mua-ket-sat-ket-bac-chong-chay) khi mua, bạn nên lưu ý đến trọng lượng, độ chịu lửa, độ an toàn, hệ thống của két và khả năng tài chính để chọn két chất lượng, phù hợp 
 Trước hết, cần phải khẳng định rằng, không có ket sat nào là không thể cháy. Bản thân két sắt cũng được cấu tạo từ các dạng vật chất có khả năng bốc cháy ở những ngưỡng nhiệt độ nhất định. Bản chất của 2 từ “chống cháy” ở đây chính là “cách nhiệt”. Có nghĩa là, két sắt chống cháy được thiết kế đặc biệt để có khả năng cách nhiệt trong trường hợp có đám cháy xảy ra. Cấu tạo lớp vỏ thân két sẽ giúp bảo vệ các vật dụng bên trong khỏi nhiệt độ lên cao của ngọn lửa, tránh cho các vật đó đạt đến ngưỡng nhiệt bốc cháy. Những con số như: chịu được nhiệt độ đám cháy lên tới 1000°C, 1200°C, 2200°C là ngưỡng bốc cháy của các chất liệu cách nhiệt, các lớp cách nhiệt. Thời gian an toàn trong đám cháy: 1 – 2 giờ đồng hồ là giới hạn tối đa về khoảng thời gian mà chất liệu cách nhiệt chịu được trước khi bốc cháy. 
 Hiện nay, các lớp cách nhiệt được thiết kế nằm giữa 2 lớp vỏ thép của thân két, chất liệu đa dạng. Ví dụ các két sắt Hòa Phát thường được bổ sung lớp cách nhiệt từ vật liệu amiăng, có khả năng chịu nhiệt 1200°C, két sắt Hà Lan lại sử dụng lớp cách nhiệt từ gốm cách nhiệt (ceramic fiber) có thể chịu được nhiệt độ 2300°C…
+* [Top 5 két sắt vân tay hot nhất 2017](https://github.com/ketsathanoi/ket-chong-chay/wiki/top-5-ket-sat-van-tay-hot-nhat-2017/)
+* [Cách sử dụng két sắt bền nhất](https://github.com/ketsathanoi/ket-chong-chay/wiki/Cach-su-dung-ket-sat-ben-nhat/)
+* [Két sắt dùng trong các gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-dung-trong-cac-gia-dinh/)
+* [Kinh nghiệm chọn mua két sắt két bạc chống cháy](https://github.com/ketsathanoi/ket-chong-chay/wiki/kinh-nghiem-chon-mua-ket-sat-chong-chay/)
 
 Những điều cần lưu ý khi mua két chống cháy
 

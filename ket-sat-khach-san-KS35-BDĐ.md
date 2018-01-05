@@ -22,6 +22,12 @@ Bảo hành 36 Tháng Giá 2,590,000 vnđ
 
 ![](https://ketsathanoi.com/public/source/ket-khach-san-moi/ket-bau-duc-den/1370/IMG_0236.jpg)
 
+* [Két sắt khách sạn KS35–BDĐ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS35-BDĐ)
+* [Két sắt khách sạn KS38–BDĐ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS38-BDĐ)
+* [Két sắt khách sạn KS421–BDĐ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-san-khach-san-KS421-BDĐ)
+* [Két sắt khách sạn KS25–BDT](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS25-BDT)
+
+
 ## Thông tin sản phẩm
 
 Bộ khóa điện tử là model mới nhất, có thể cài đặt được từ 3 – 8 mã số có màn hình LED 

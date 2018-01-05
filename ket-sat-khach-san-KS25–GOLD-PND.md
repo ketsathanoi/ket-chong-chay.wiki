@@ -22,6 +22,12 @@ Bảo hành 36 Tháng Giá 1,890,000 vnđ
 
 ![](https://ketsathanoi.com/public/source/ket-khach-san-moi/pin-ngoai-gold/1370/IMG_0326.jpg)
 
+* [Két sắt khách sạn KS25–GOLD-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS25–GOLD-PND)
+* [Két sắt khách sạn KS35–GOLD-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS35-GOLD-PND/)
+* [Két sắt khách sạn KS38–GOLD-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS38-GOLD-PND)
+* [Két sắt khách sạn KS421–GOLD-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS421-GOLD-PND/)
+
+
 ## Thông tin sản phẩm
 
 Bộ khóa điện tử là model mới nhất, có thể cài đặt được từ 3 – 8 mã số có màn hình LED 

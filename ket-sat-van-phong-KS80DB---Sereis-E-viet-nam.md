@@ -20,6 +20,13 @@ Thương hiệu [WELKO](https://ketsathanoi.com/) - loại sản phẩm [két s�
 
 Bảo hành 36 Tháng Giá 2,750,000 vnđ
 
+
+Xem thêm các sản phẩm cùng loại như
+* [Két sắt KS80D Brown - Series E SILVER VIETNAM](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80DB-Series-E-Korea)
+* [Két sắt văn phòng KS80D Brown Series E SILVER VIETNAM](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80D-Brown-Series-E-SILVER-VIETNAM)
+* [Két sắt văn phòng KS80D Brown - Series Khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80D-Brown---Series-khoa-co)
+* [Két sắt văn phòng KS80DB - Sereis E Việt Nam](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80DB---Sereis-E-viet-nam/)
+
 ![](https://ketsathanoi.com/public/source/ket-sat-van-phong/KS80DB-SE-VN/700/KS80DB-Series-E-VietNam(1).jpg)
 
 TIÊU CHUẨN KÉT CHỐNG CHÁY:

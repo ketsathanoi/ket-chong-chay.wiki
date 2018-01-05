@@ -8,6 +8,12 @@ Két sắt mini âm tường phù hợp cho các căn hộ có diện tích nh�
 Vỡi những căn nhà nhỏ hoặc các căn hộ chung cư thì việc sử dụng két sắt đặt bên ngoài sẽ chiếm nhiều diện tích sử dụng hơn và tất nhiên tính thẩm mỹ cũng sẽ không được cao. Khi đó giải pháp két sắt mini âm tường trở thành ưu thế. Nó tiết kiệm được phần lớn diện tích sử dụng trong nhà. Chính vì vậy hiện tại két mini âm tương được sản xuất với diện tích nhỏ phù hợp với nhu cầu lưu trữ một lượng ít tài sản cho khách hàng.
 ![](https://ketsathanoi.com/public/source/ket-khach-san-moi/ket-bau-duc-trang/1370/IMG_0172.jpg?1512116642736)
 
+* [Két sắt khách sạn KS35–ORBITECH](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS35-orbitech/)
+* [Két sắt khách sạn KS38–ORBITECH](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS38-orbitech/)
+* [Két sắt khách sạn KS421–ORBITECH](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS421-orbitech/)
+* [Két sắt mini âm tường](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-mini-am-tuong/)
+
+
 Xem thêm các sản phẩm khác tại: [https://ketsathanoi.com/](https://ketsathanoi.com/) > Chi tiết vui lòng liên hệ 098 2770404 
 
 Két mini âm tường đa dạng về kiểu dáng

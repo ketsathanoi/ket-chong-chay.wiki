@@ -22,6 +22,11 @@ Bảo hành 36 Tháng Giá 1,460,000 vnđ
 
 ![](https://ketsathanoi.com/public/source/ket-khach-san-moi/ket-chia/1370/IMG_0135.jpg)
 
+* [Két sắt khách sạn KS38-ACT VUÔNG](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS38-ACT-vuong/)
+* [Két sắt khách sạn KS421-ACT VUÔNG](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS421-act-vuong/)
+* [Két sắt khách sạn KS25-D KEY](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS25-d-key/)
+* [Két sắt khách sạn KS35-D KEY](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS35-d-key/)
+
 ## Thông tin sản phẩm
 
 Bộ khóa điện tử là model mới nhất, có thể cài đặt được từ 3 – 8 mã số có màn hình LED 

@@ -7,6 +7,11 @@ Xem thêm các mẫu két sắt chống cháy cao cấp tại: [https://ketsatha
 
 Chỉ số an toàn của két sắt chống cháy
 Điều quan trọng nhất khi đi mua két sắt chống cháy là các chỉ số an toàn chống cháy của két săt, các chỉ số này thường được cấp các chứng chỉ như CE, ETL, UL, cần phải đề nghị chủ cửa hàng cho xem các chứng chỉ này ( có thể là bản chứng chỉ xuất xưởng của két bạc chống cháy ). Sau đó cần lựa chọn các loại két sắt có chất liệu hợp kim tốt, với chất liệu thép cứng rắn, không dễ bị xuyên thủng. Chỉ lựa chọn những chiếc két sắt có cửa, hệ thống khóa chốt, hèm an toàn chắc chắn để bảo vệ an toàn cho hồ sơ, tiền bạc bên trong, Những chiếc két sắt có hệ thống báo động, chống di dời thường tốt hơn những loại không có.
+* [Các loại két sắt ngân hàng cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-loai-ket-sat-ngan-hang-cao-cap/)
+* [Hệ thống khóa an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/he-thong-an-toan-cua-ket-sat/)
+* [Phương pháp lựa chọn Két sắt chống cháy](https://github.com/ketsathanoi/ket-chong-chay/wiki/phuong-phap-lua-chon-ket-sat-chong-chay/)
+* [Sử dụng két sắt chống cháy đúng cách](https://github.com/ketsathanoi/ket-chong-chay/wiki/su-dung-ket-sat-chong-chay-dung-cach/)
+
 
 Tính năng chống cháy
 Khi chọn mua két sắt chống cháy thì chỉ số chống cháy của sản phẩm cũng không thể bỏ qua, bạn cần hỏi rõ tính năng chống cháy của sản phẩm như nào, khả năng chống cháy ra sao, nhiệt độ tối đa là bao nhiêu, có thể chịu được đám cháy lớn trong thời gian bao nhiêu phút. phải nắm chắc được điều này thì bạn sẽ mua được két sắt chống cháy phù hợp

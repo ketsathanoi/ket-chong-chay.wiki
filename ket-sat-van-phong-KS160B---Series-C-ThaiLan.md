@@ -20,6 +20,11 @@ Thương hiệu [WELKO](https://ketsathanoi.com/) - loại sản phẩm [két s�
 
 Bảo hành 36 Tháng Giá 6,900,000 vnđ
 
+* [Két sắt văn phòng KS140B - Series C Thai Lan](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS140B-Series-C-Thai-Lan/)
+* [Két sắt văn phòng KS140B - Series E Korea](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS140B---Series-E-Korea)
+* [Két sắt văn phòng KS160B - Series E Việt Nam](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS160B-Series-E-vn)
+* [Két sắt két bạc văn phòng KS160B - Series C ThaiLan](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS160B---Series-C-ThaiLan)
+
 ![](https://ketsathanoi.com/public/source/ket-sat-van-phong/KS160B-SC-TL/700/KS160B-Series-C-ThaiLan(1).jpg)
 
 TIÊU CHUẨN KÉT CHỐNG CHÁY:

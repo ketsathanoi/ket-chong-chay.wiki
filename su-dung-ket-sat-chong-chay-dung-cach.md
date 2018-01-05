@@ -12,6 +12,11 @@ Chức năng chống cháy của két sắt
 Tiêu chí an toàn của sản phẩm
 
 Độ an toàn cho tài sản của sản phẩm là tiêu chí hàng đầu khi lựa chọn két bạc. Khi xem xét tiêu chí này, bạn cần chú ý tới chất liệu két sắt két bạc là thép chắc chắc, cũng như kiểu dáng, trọng lượng, khóa két có chốt chắc chắn, vừa khít không có khe hở, hệ thống chống trộm hiện đại, nhanh nhạy, hệ thống chống cháy hiệu quả…
+* [Các loại két sắt ngân hàng cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-loai-ket-sat-ngan-hang-cao-cap/)
+* [Hệ thống khóa an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/he-thong-an-toan-cua-ket-sat/)
+* [Phương pháp lựa chọn Két sắt chống cháy](https://github.com/ketsathanoi/ket-chong-chay/wiki/phuong-phap-lua-chon-ket-sat-chong-chay/)
+* [Sử dụng két sắt chống cháy đúng cách](https://github.com/ketsathanoi/ket-chong-chay/wiki/su-dung-ket-sat-chong-chay-dung-cach/)
+
 
 Chất lượng ổ đa khóa
 

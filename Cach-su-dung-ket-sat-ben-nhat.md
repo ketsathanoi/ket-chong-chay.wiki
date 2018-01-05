@@ -8,6 +8,12 @@ Két sắt có đặc điểm lớn nhất chính là tính năng bảo vệ cho
 
 Khi Sử dụng dòng két này bạn cần chú ý đến việc vệ sinh mắt đọc vân tay. Nếu như bạn để mắt đọc bị bẩn thì rất dễ gặp tình trạng không mở được két. Ngoài ra bạn cũng phải đảm bảo rằng tay mình không bị trầy xước. Nếu như ngón tay dùng mã của bạn gặp vấn đề thì chắc chắn sx không mở được két.  
 
+* [Top 5 két sắt vân tay hot nhất 2017](https://github.com/ketsathanoi/ket-chong-chay/wiki/top-5-ket-sat-van-tay-hot-nhat-2017/)
+* [Cách sử dụng két sắt bền nhất](https://github.com/ketsathanoi/ket-chong-chay/wiki/Cach-su-dung-ket-sat-ben-nhat/)
+* [Két sắt dùng trong các gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-dung-trong-cac-gia-dinh/)
+* [Kinh nghiệm chọn mua két sắt két bạc chống cháy](https://github.com/ketsathanoi/ket-chong-chay/wiki/kinh-nghiem-chon-mua-ket-sat-chong-chay/)
+
+
 Trong trường hợp bạn nhập mã sai liên tục nhiều lần thì rất dễ có khả năng bộ khóa sẽ khoogn hoạt động chính xác được.
 
 Đối với dòng két sắt điện tử thì bạn nên thường xuyên thay pin để đảm bảo két luôn luôn có năng lượng để mở khóa. Két điện tử thông thường sử dụng hệ thống mã được nhập vào từ bàn phím. Trong trường hợp lâu ngày mà bạn không sử dụng đến nó thì bạn cần phải rút pin ra ngoài để tránh trường hợp pin bị hỏng chảy nước. Điều này sẽ tác động đến bộ khóa và làm hỏng bộ khóa.

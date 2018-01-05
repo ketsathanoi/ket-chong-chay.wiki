@@ -22,6 +22,11 @@ Bảo hành	36 Tháng Giá	1,990,000 vnđ
 
 ![](https://ketsathanoi.com/public/source/ket-khach-san-moi/pin-ngoai-den-silver/1370/IMG_0326.jpg)
 
+* [Két sắt khách sạn KS35-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS35-SILVER-PND/)
+* [Két sắt khách sạn KS25-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS25-SILVER-PND/)
+* [Két sắt khách sạn KS38-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS38-SILVER-PND/)
+* [Két sắt khách sạn KS421-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS421-SILVER-PND/)
+
 
 ## Thông tin sản phẩm
 

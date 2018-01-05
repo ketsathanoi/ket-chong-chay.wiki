@@ -19,6 +19,10 @@ Hệ thống khóa liên hoàn thông minh 01 đổi mã- 01 chìa bi - 01 tay c
 Thương hiệu [WELKO](https://ketsathanoi.com/) - loại sản phẩm [két sắt văn phòng cao cấp](https://ketsathanoi.com/san-pham/ket-sat-ket-bac-van-phong) 
 
 Bảo hành 36 Tháng Giá 3,300,000 vnđ
+* [Két sắt văn phòng KS80DB-Series E Korea](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80DB-Series-E-han-quoc/)
+* [Két sắt văn phòng KS80N Brown - Series C ThaiLan](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80N-Brown---Series-C-ThaiLan)
+* [Két sắt két bạc văn phòng KS80N Brown - Series E Vietnam](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80N-Brown-Series-E-Vietnam)
+* [Két sắt văn phòng KS80N Brown - Series Khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80N-Brown---Series-khoa-co)
 
 ![](https://ketsathanoi.com/public/source/ket-sat-van-phong/KS80N-BSC-TL/700/KS80N-Brown-Series-C-ThaiLan(1).jpg)
 

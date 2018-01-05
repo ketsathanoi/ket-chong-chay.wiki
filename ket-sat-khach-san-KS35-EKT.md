@@ -1,4 +1,4 @@
-Két sắt khách sạn KS35-EKT
+[Két sắt khách sạn KS35-EKT](https://ketsathanoi.com/chi-tiet/ket-sat-khach-san-ks35-ekt)
 
 Model	KS35-EKT
 

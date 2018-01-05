@@ -20,6 +20,12 @@ Thương hiệu [HOMESUN](https://ketsathanoi.com/) - loại sản phẩm [két 
 
 Bảo hành	36 Tháng Giá	1,890,000 vnđ
 
+* [Két sắt khách sạn KS35-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS35-SILVER-PND/)
+* [Két sắt khách sạn KS25-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS25-SILVER-PND/)
+* [Két sắt khách sạn KS38-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS38-SILVER-PND/)
+* [Két sắt khách sạn KS421-SILVER-PND](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS421-SILVER-PND/)
+
+
 KÉT SẮT KHÁCH SẠN CAO CẤP THẾ HỆ MỚI PIN NGOÀI
 MÃ: KS25 - SILVER - PND
 

@@ -1,7 +1,11 @@
 Top 5 két sắt vân tay hot nhất 2017
 Công nghệ vân tay đang phổ biến trong nhiều lĩnh vực khác nhau. Trong đó két sắt cũng là lĩnh vực được áp dụng công nghệ hiện đại này. Các sản phẩm két sắt vân tay đang dần chiếm lĩnh thị trường. Két vân tay được sản xuất với công nghệ hiện đại và đang là xu hướng mới.
 
-két sắt khóa vân tay
+* [Top 5 két sắt vân tay hot nhất 2017](https://github.com/ketsathanoi/ket-chong-chay/wiki/top-5-ket-sat-van-tay-hot-nhat-2017/)
+* [Cách sử dụng két sắt bền nhất](https://github.com/ketsathanoi/ket-chong-chay/wiki/Cach-su-dung-ket-sat-ben-nhat/)
+* [Két sắt dùng trong các gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-dung-trong-cac-gia-dinh/)
+* [Kinh nghiệm chọn mua két sắt két bạc chống cháy](https://github.com/ketsathanoi/ket-chong-chay/wiki/kinh-nghiem-chon-mua-ket-sat-chong-chay/)
+
 
 Ưu và nhược điểm của két sắt vân tay
 Trong năm 2017 thì những sản phẩm két sắt vân tay tại showroom két sắt hà nội được rất nhiều khách hàng tin tưởng lựa chọn. 

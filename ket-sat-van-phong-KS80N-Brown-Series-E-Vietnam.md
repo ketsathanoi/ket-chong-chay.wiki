@@ -1,4 +1,4 @@
-[Két sắt két bạc văn phòng KS80N Brown - Series E Vietnam]
+[Két sắt két bạc văn phòng KS80N Brown - Series E Vietnam](https://ketsathanoi.com/chi-tiet/ket-sat-ket-bac-van-phong-ks80n-brown-series-e-vietnam)
 
 Model	KS80N Brown - Series E Vietnam
 

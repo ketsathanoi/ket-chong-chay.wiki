@@ -5,6 +5,12 @@ Ngoài hệ thống an ninh nghiêm ngặt, các loại ngân hàng két sắt n
 
 Xét về ổ khóa, két sắt ngân hàng được chia làm các loại cơ bản đó là két sắt khóa vân tay, két sắt khóa điện tử và két sắt khóa cơ. Ngày nay, để tăng cường tính bảo mật cũng như sự tiện lợi thì két sắt ngân hàng còn được trang bị các ổ đa khóa kết hợp 2 đến 3 loại khóa. Két sắt này được chế tạo với 3 lớp sơn bên ngoài và hai lớp thành két bảo vệ.
 
+* [Các loại két sắt ngân hàng cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-loai-ket-sat-ngan-hang-cao-cap/)
+* [Hệ thống khóa an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/he-thong-an-toan-cua-ket-sat/)
+* [Phương pháp lựa chọn Két sắt chống cháy](https://github.com/ketsathanoi/ket-chong-chay/wiki/phuong-phap-lua-chon-ket-sat-chong-chay/)
+* [Sử dụng két sắt chống cháy đúng cách](https://github.com/ketsathanoi/ket-chong-chay/wiki/su-dung-ket-sat-chong-chay-dung-cach/)
+
+
 Tính năng chống sao chép chìa cực kì hữu ích. Tính năng không thể thiếu của két sắt ngân hàng là chống cháy cực tốt.
 
 Xem thêm các sản phẩm khác tại: [https://ketsathanoi.com/](https://ketsathanoi.com/) > Chi tiết vui lòng liên hệ 098 2770404  

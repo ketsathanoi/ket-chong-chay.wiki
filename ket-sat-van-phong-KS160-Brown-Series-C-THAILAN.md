@@ -21,6 +21,11 @@ Bảo hành	36 Tháng Giá	6,900,000 vnđ
 
 ![](https://ketsathanoi.com/public/source/ket-sat-van-phong/KS160-BSC-TL/700/KS160-Brown-Series-C-THAILAN(1).jpg)
 
+* [Két sắt văn phòng KS160B - Series Fingerprint](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS160B---Series-Fingerprint)
+* [Két sắt văn phòng KS160Brown - Series C THAILAN](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS160-Brown-Series-C-THAILAN/)
+* [Két sắt văn phòng KS160 Brown - Series Fingerprint](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS160-Brown-Series-Fingerprint/)
+* [Két bạc văn phòng KS160B-Series Khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS160B-series-khoa-co)
+
 TIÊU CHUẨN KÉT CHỐNG CHÁY:
 
 Sản phẩm sản xuất theo tiêu chuẩn Quốc tế: ( CÓ GIẤY CHỨNG NHẬN)

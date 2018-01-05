@@ -1,4 +1,4 @@
-[Két sắt khách sạn KS421–GOLD-PND](https://ketsathanoi.com/chi-tiet/ket-sat-khach-san-ks421%E2%80%93gold-pnd
+[Két sắt khách sạn KS421–GOLD-PND](https://ketsathanoi.com/chi-tiet/ket-sat-khach-san-ks421%E2%80%93gold-pnd)
 
 Model	KS421–GOLD-PND
 

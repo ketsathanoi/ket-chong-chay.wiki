@@ -34,6 +34,13 @@ Kích Thước Ngăn kéo: Cao 35 * Rộng 250 * Sâu 230 mm
 
 Trọng Lượng: 70kg ± 10Kg
 
+
+Xem thêm các sản phẩm cùng loại như
+* [Két sắt KS80D Brown - Series E SILVER VIETNAM](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80DB-Series-E-Korea)
+* [Két sắt văn phòng KS80D Brown Series E SILVER VIETNAM](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80D-Brown-Series-E-SILVER-VIETNAM)
+* [Két sắt văn phòng KS80D Brown - Series Khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80D-Brown---Series-khoa-co)
+* [Két sắt văn phòng KS80DB - Sereis E Việt Nam](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80DB---Sereis-E-viet-nam/)
+
 ## Két sắt văn phòng KS80D Brown Series E SILVER VIETNAM
 
 TIÊU CHUẨN KÉT CHỐNG CHÁY:

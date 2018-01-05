@@ -1,4 +1,4 @@
-# Cách sử dụng két sắt bền nhất
+[Cách sử dụng két sắt bền nhất](https://ketsathanoi.com/tin-tuc/cach-su-dung-ket-sat-ben-nhat)
 
 Két sắt là sản phẩm hiện đại và đang được rất nhiều hộ gia đình quan tâm đến. Chính vì thế các nhà máy sản xuất cũng đưa ra thị trường những dòng sản phẩm két tốt hơn. Ví dụ như [két sắt vân tay, két sắt điện tử, két khóa cơ đổi mã](https://ketsathanoi.com). Hay những dòng két sắt sử dụng hệ thống đa khóa phức tạp. 
  

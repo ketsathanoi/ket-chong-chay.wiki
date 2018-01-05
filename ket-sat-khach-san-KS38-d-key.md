@@ -22,6 +22,12 @@ Bảo hành 36 Tháng Giá 1,560,000 vnđ
 
 ![](https://ketsathanoi.com/public/source/ket-khach-san-moi/ket-chia/1370/IMG_0135.jpg)
 
+* [Két sắt khách sạn KS38-D KEY](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS38-d-key/)
+* [Két sắt khách sạn KS421-D KEY](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS421-d-key/)
+* [Két sắt khách sạn KS50 ÂM TƯỜNG](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS50-am-tuong/)
+* [Két sắt khách sạn KS25–ORBITECH](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-KS25-orbitech/)
+
+
 ## Thông tin sản phẩm
 
 Bộ khóa điện tử là model mới nhất, có thể cài đặt được từ 3 – 8 mã số có màn hình LED 

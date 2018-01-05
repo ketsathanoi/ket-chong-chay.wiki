@@ -5,6 +5,11 @@ Tại sao két sắt là giải pháp an toàn để bảo vệ tài sản và c
 Cấu tạo chung của các loại két về cơ bản là giống nhau, chỉ khác về vật liệu sử dụng để sản xuất két.
 
 Các loại két sắt ngân hàng, két sắt cho an ninh quốc phòng, két sắt kho bạc là có thiết kế đặc biệt hơn, nhất là ở hệ thống khóa an toàn được làm bằng hệ thống đa khóa cực kì phức tạp. Các dòng két sắt nói chung đều được cấu tạo từ 3 bộ phận chính là khung sườn két, hộp khóa két và cánh cửa két.
+* [Các loại két sắt ngân hàng cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-loai-ket-sat-ngan-hang-cao-cap/)
+* [Hệ thống khóa an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/he-thong-an-toan-cua-ket-sat/)
+* [Phương pháp lựa chọn Két sắt chống cháy](https://github.com/ketsathanoi/ket-chong-chay/wiki/phuong-phap-lua-chon-ket-sat-chong-chay/)
+* [Sử dụng két sắt chống cháy đúng cách](https://github.com/ketsathanoi/ket-chong-chay/wiki/su-dung-ket-sat-chong-chay-dung-cach/)
+
 
 Khung két thường được làm bằng các tấm thép chịu nhiệt dày 3 lớp, ở giữa là các vật liệu chống cháy như Silica, bê tông xốp, gang,… giữa hai lớp vỏ nhằm mục đích ngăn nhiệt bên ngoài truyền vào bên trong két.
 

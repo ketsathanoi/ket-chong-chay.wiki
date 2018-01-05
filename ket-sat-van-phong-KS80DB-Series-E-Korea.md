@@ -26,6 +26,12 @@ Bảo hành 36 Tháng
 
 Giá 4,100,000 vnđ 
 
+Xem thêm các sản phẩm cùng loại như
+* [Két sắt KS80D Brown - Series E SILVER VIETNAM](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80DB-Series-E-Korea)
+* [Két sắt văn phòng KS80D Brown Series E SILVER VIETNAM](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80D-Brown-Series-E-SILVER-VIETNAM)
+* [Két sắt văn phòng KS80D Brown - Series Khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80D-Brown---Series-khoa-co)
+* [Két sắt văn phòng KS80DB - Sereis E Việt Nam](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-van-phong-KS80DB---Sereis-E-viet-nam/)
+
 ## Két sắt văn phòng KS80DB-Series E Korea
 
 KÉT SẮT VĂN PHÒNG CAO CẤP DÒNG KS ĐÚC ĐẶC NGUYÊN KHỐI ÉP THẾ HỆ MỚI NHẤT VÀ HIỆN ĐẠI NHẤT

@@ -6,6 +6,12 @@ Ngày nay những chiếc két sắt két bạc đang được sử dụng để
 Sử dụng mật khẩu thật tốt
 Nhiều người cho rằng chiếc két sắt đã đặt trong gia đình thì sẽ tuyệt đối an toàn không cần phải lo lắng bất kì điều gì nữa. Tuy nhiên họ lại chủ quan không biết rằng việc cài đặt mật khẩu là quy trình bắt buộc phải làm cho bất kỳ một chiếc két sắt két bạc nào. Để cài đặt mật khẩu chính xác với những ký tự mã số phù hợp và có tính bảo mật cao sẽ làm tăng lên rất lớn khả năng an toàn của két. 
 
+* [Top 5 Sản phẩm két sắt tốt nhất dành cho gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/top-5-san-pham-ket-sat-tot-nhat-danh-cho-gia-dinh/)
+* [Các vấn đề cần chú ý khi sử dụng két sắt an toàn](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-van-de-can-chu-y-khi-su-dung-ket-sat-an-toan/)
+* [Làm sao để mở két sắt két bạc mini khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/lam-sao-de-mo-ket-sat-ket-bac-mini-khoa-co/) 
+* [Những lưu ý cần biết khi sử dụng két sắt két bạc](https://github.com/ketsathanoi/ket-chong-chay/wiki/nhung-luu-y-can-biet-khi-su-dung-ket-sat/)
+
+
 Có thể nói rằng nếu bạn không cài đặt mã an toàn thì bạn đã đánh mất đi một nửa giá trị của chiếc két sắt an toàn trong gia đình mình. 
 
 Hơn nữa nếu như bạn không cài mật khẩu hoặc khóa bảo mật thì khi bị trộm cắp kẻ trộm sẽ dễ dàng đánh cắp tài sản của bạn mà chẳng khó khăn gì. 

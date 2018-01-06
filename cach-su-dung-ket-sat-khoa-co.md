@@ -3,6 +3,10 @@ Mỗi loại két sắt lại có những cách sử dụng hay cách mở khóa
 
 Mở khóa két sắt khóa cơ như thế nào?+
 Xem thêm các sản phẩm thương hiệu [HOMESUN](https://ketsathanoi.com/) - loại sản phẩm [két sắt khách sạn](https://ketsathanoi.com/san-pham/ket-sat-khach-san)   
+* [6 bước kiểm tra độ an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/6-buoc-kiem-tra-do-an-toan-cua-ket-sat)
+* [Cách nhận biết két sắt kém chất lượng](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-nhan-biet-ket-sat-kem-chat-luong)
+* [Cách sử dụng két sắt khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-su-dung-ket-sat-khoa-co/)
+* [Két sắt khách sạn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-tai-ha-noi/)
 Sau đây két sắt cao cấp sẽ giới thiệu đến các bạn cách mở két sắt khóa cơ sao cho đảm bảo an toàn và có độ bền lâu nhất.
 
 Bước 1: Quay núm khóa theo chiều kim đồng hồ 3 vòng đến số thứ nhất.

@@ -4,6 +4,11 @@ Xem thêm các sản phẩm thương hiệu [HOMESUN](https://ketsathanoi.com/) 
 Màu sắc kém sắc nét
 Các loại két sắt an toàn, chính hãng, chất lượng đảm bảo được sơn bằng công nghệ sơn tĩnh điện cho màu sắc rõ ràng, hiện đại, bóng đẹp và tạo cảm giác sần sần khi sờ tay vào. Mặt khác, các loại két sắt là hàng giả, kém chất lượng được sơn bằng công nghệ thường nên màu sắc kém sắt nét hơn so với két sắt thật và khi sờ vào có cảm giác nhẵn, mịn. Két sắt chính hãng có màu sắc sắc nét, bóng đẹp hơn hẳn so với két sắt kém chất lượng
 
+* [6 bước kiểm tra độ an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/6-buoc-kiem-tra-do-an-toan-cua-ket-sat)
+* [Cách nhận biết két sắt kém chất lượng](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-nhan-biet-ket-sat-kem-chat-luong)
+* [Cách sử dụng két sắt khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-su-dung-ket-sat-khoa-co/)
+* [Két sắt khách sạn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-tai-ha-noi/)
+
 Cách nhận biết két sắt kém chất lượng
 
 Trọng lượng két nhẹ

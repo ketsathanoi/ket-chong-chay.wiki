@@ -2,6 +2,11 @@
 Ngày nay, trên thị trường xuất hiện không ít những dòng két sắt hàng giả, hàng nhái khiến cho người tiêu dùng thấy hoang mang khi chọn mua cho gia đình mình một chiếc két sắt. Cùng với sự phát triển mạnh mẽ và cực kỳ nhanh chóng trong xã hội ngày nay, các nguồn thu nhập của người dân trong xã hội đó phát triển quá phát triển.Do đó, két an toàn, két bạc đã trở thành một trong những sản phẩm không thể thiếu trong các văn phòng, doanh nghiệp, gia đình và trường học.
 
 Vậy để phân biệt được đâu là két sắt giả và két sắt chính hãng như thế nào? bạn hãy Cùng chúng tôi tìm hiểu dưới bài viết sau đây.
+* [Cách phân biệt két sắt thật và két sắt giả](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-phan-biet-ket-sat-that-va-gia/)
+* [Lý do nên chọn mua két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/ly-do-nen-chon-mua-ket-sat-cao-cap/)
+* [Két sắt khóa cơ là gì có tính năng gì nổi bật](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khoa-co-la-gi-co-tinh-nang-gi-noi-bat/)
+* [Cách chọn mua két sắt tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-chon-mua-ket-sat-tai-ha-noi/)
+* [Địa chỉ mua két sắt an toàn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/dia-chi-mua-ket-sat-an-toan-tai-ha-noi/)
 
 Hướng dẫn cách phân biệt két sắt thật và giả Sau đây bạn hãy cùng két sắt cao cấp nhận biết két sắt thật và két sắt giả qua những yếu tố cơ bản nhất để bạn có thể phân biệt được két bạc thật hay két bạc giả trên thị trường. Để chọn ra được sản phẩm chính hãng an toàn nhất cho gia đình, doanh nghiệp, công ty...
 

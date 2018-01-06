@@ -3,6 +3,12 @@ Trên thị trường ngày nay sản phẩm két sắt rất đa dạng trong c
 
 Với những kinh nghiệm két sắt của nhiều người, khi bạn muốn mua két sắt để cất trữ, bảo vệ an toàn tài sản thì nên chọn loại két sắt chất lượng mà giá thành hợp lý. Ngoài ra bạn cũng Không vì ham rẻ mà chọn loại két bạc không rõ nguồn gốc, trôi nổi trên thị trường vì nó sẽ không đảm bảo chất lượng cũng như sự an toàn của tài sản. Bởi vậy khi chọn mua két có trọng lượng từ 50kg trở lên đến 200kg mà giá thành lại quá rẻ, chỉ từ 1- 2 triệu đồng thì bạn cần kiểm tra kỹ lại chất lượng của sản phẩm. Thông thường thì két sắt nếu có giá thấp quá thì sẽ không đảm bảo chất lượng, không có khả năng chống cháy, các chốt an toàn được làm từ ống nhôm rỗng nên rất dễ bị cạy phá,…
 
+* [Két sắt loại nào tốt](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-loai-nao-tot/)
+* [Hướng dẫn mở khóa két sắt các loại](https://github.com/ketsathanoi/ket-chong-chay/wiki/huong-dan-mo-khoa-ket-sat/)
+* [Tư vấn chọn mua két sắt cao cấp cho gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/tu-van-chon-mua-ket-sat-cao-cap-cho-gia-dinh/)
+* [Mua két sắt khách sạn cần những tiêu chí gì](https://github.com/ketsathanoi/ket-chong-chay/wiki/mua-ket-sat-khach-san-can-nhung-tieu-chi-gi0)
+
+
  Két sắt cao cấp luôn đảm bảo tính an toàn và độ bảo mật cao  
 Bạn xác định mua két sắt nếu bạn có mức kinh phí dồi dào cho việc mua sắm, nếu nhu cầu sử dụng két sắt cao cấp  thì bạn có thể chọn dòng két sắt xuất khẩu So với những loại két sắt khác cùng kích cỡ thì két sắt xuất khẩu có trọng lượng nặng gấp đôi,  các thông số ,chỉ số an toàn và chống cháy cũng cao hơn so với các dòng két sắt thông thường khác.
 

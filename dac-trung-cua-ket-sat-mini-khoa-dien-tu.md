@@ -5,6 +5,11 @@ Két sắt két bạc to với khối lượng lớn phù hợp với nhu cầu 
 
 Đặc trưng của két sắt mini là kiểu dáng nhỏ gọn, có thể di chuyển dễ dàng và phù hợp với nhiều diện tich sắp xếp đồ đạc, có thể đặt chúng trong tủ đồ, tủ quần áo hay trên oto.
 
+* [Ưu điểm của két sắt két bạc ngân hàng](https://github.com/ketsathanoi/ket-chong-chay/wiki/uu-diem-cua-ket-sat-ngan-hang/)
+* [Đặc trưng của két sắt két bạc mini khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/dac-trung-cua-ket-sat-mini-khoa-dien-tu/)
+* [Lựa chọn vị trí đặt két sắt để tránh hỏa hoạn](https://github.com/ketsathanoi/ket-chong-chay/wiki/lua-chon-vi-tri-dat-ket-sat-de-tranh-hoa-hoan/)
+* [Đặt vật phẩm phong thủy trong két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/dat-vat-phong-thuy-trong-ket-sat/)
+
 Về cấu tạo thì tương tự các dòng két sắt két bạc lớn khác, két sắt mini có thiết kế chắc chắn, bền vững và được cấu thành từ các vật liệu chuyên dụng, khung sườn đúc đặc, đảm bảo tính an toàn và độ bền cao.
 
 Nhiều người có suy nghĩ ràng két sắt có kích thước lớn sẽ có độ chắc chắn và an toàn cao hơn két sắt mini? Điều này chưa chắc đã đúng vì hiện nay thì các dòng két sắt két bạc có kích thước nhỏ được các nhà sản xuất nghiên cứu và sản xuất có những tính năng ưu việt mà không thua kém gì các két sắt có kích thước lớn.

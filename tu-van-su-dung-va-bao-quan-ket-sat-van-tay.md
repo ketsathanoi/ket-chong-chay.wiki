@@ -6,6 +6,12 @@ Két sắt vân tay có tốt đến mấy cũng nên dùng đúng cách và b�
 Một số chú ý khi sử dụng két sắt vân tay
 Mỗi một sản phẩm đều có cách sử dụng khác nhau, nhưng làm sao để sử dụng đúng cách  là điều mà nhiều người luôn quan tâm đến. Đối với két sắt vân tay thì cách sử dụng rất đơn giản bạn nên chú ý những điều sau đây.
 Xem thêm các sản phẩm thương hiệu [HOMESUN](https://ketsathanoi.com/) - loại sản phẩm [két sắt khách sạn](https://ketsathanoi.com/san-pham/ket-sat-khach-san)   
+
+* [Tư vấn sử dụng và bảo quản két sắt vân tay](https://github.com/ketsathanoi/ket-chong-chay/wiki/tu-van-su-dung-va-bao-quan-ket-sat-van-tay/)
+* [Những lưu ý khi sử dụng két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/nhung-luu-y-khi-su-dung-ket-sat-cao-cap/)
+* [Nguyên tắc chọn mua két sắt chính hãng](https://github.com/ketsathanoi/ket-chong-chay/wiki/nguyen-tac-chon-mua-ket-sat-chinh-han/) 
+* [Các mẫu két sắt phổ biến hiện nay](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-mau-ket-sat-pho-bien-hien-nay/)
+
 Giảm thiểu gần một số chất hao mòn
 Không treo, buộc bất cứ đồ gì trên tay cầm của khóa.
 Giữ cho bề mặt của mắt cảm biến luôn sạch sẽ, khô ráo. Vệ sinh mặt cảm biến bằng khăn mềm, sạch và khô.

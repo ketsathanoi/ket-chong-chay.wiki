@@ -1,6 +1,10 @@
 [Két sắt khách sạn tại hà nội](https://ketsathanoi.com/tin-tuc/ket-sat-khach-san-tai-ha-noi)
 Két sắt khách sạn hiện nay đang được ưa chuộng sử dụng bởi nó là vật dụng không thể thiếu trong các khách sạn. Vậy khi chọn mua két sắt khách sạn tại hà nội bạn cần chú ý những gì?
 Xem thêm các sản phẩm thương hiệu [HOMESUN](https://ketsathanoi.com/) - loại sản phẩm [két sắt khách sạn](https://ketsathanoi.com/san-pham/ket-sat-khach-san)   
+* [6 bước kiểm tra độ an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/6-buoc-kiem-tra-do-an-toan-cua-ket-sat)
+* [Cách nhận biết két sắt kém chất lượng](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-nhan-biet-ket-sat-kem-chat-luong)
+* [Cách sử dụng két sắt khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-su-dung-ket-sat-khoa-co/)
+* [Két sắt khách sạn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-tai-ha-noi/)
 Dòng két sắt ngày nay trên thị trường rất đa dạng với nhiều thương hiệu khác nhau, nhưng để lựa chọn được sản phẩm tốt thì lại là điều khó khăn đối với nhiều khách sạn nếu không chọn được nhà cung cấp sản phẩm chính hãng. chính vì vậy mà những ông chủ khách sạn thường chọn những  tại các đại lý, đơn vị có uy tín nhiều năm trên thị trường, để mua két sắt trang bị cho khách sạn của mình, đảm bảo an toàn tài sản cho khách hàng đến nghỉ. Chọn mua két sắt khách sạn mang lại sự yên tâm hơn.
 
 Chọn mua két sắt khách sạn tại hà nội nên lưu ý một số điều sau đây:

@@ -5,7 +5,11 @@ Sau đây chúng tôi giới thiệu đến bạn top 5 sản phẩm két sắt 
 Top 1: Két sắt cánh đúc ks160 vân tay đen
 Nổi bật với bộ khóa vân tay cao cấp. Chất liệu thép đúc cùng với hệ số an toàn cực cao.
 ket sat van tay Ks160 đen có trọng lượng 160KG, kích thước bên ngoài: 780 * 530 * 560, kích thước sử dụng: 420 * 420 * 360 và ngăn kéo 140 * 420 * 330.
-Đây là sản phẩm có khả năng chống cháy nổ cực tốt.
+
+* [Top 5 Sản phẩm két sắt tốt nhất dành cho gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/top-5-san-pham-ket-sat-tot-nhat-danh-cho-gia-dinh/)
+* [Các vấn đề cần chú ý khi sử dụng két sắt an toàn](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-van-de-can-chu-y-khi-su-dung-ket-sat-an-toan/)
+* [Làm sao để mở két sắt két bạc mini khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/lam-sao-de-mo-ket-sat-ket-bac-mini-khoa-co/) 
+* [Những lưu ý cần biết khi sử dụng két sắt két bạc](https://github.com/ketsathanoi/ket-chong-chay/wiki/nhung-luu-y-can-biet-khi-su-dung-ket-sat/)
 
  
 Top 2: sản phẩm két sắt chống cháy kcc 110 khóa điện tử

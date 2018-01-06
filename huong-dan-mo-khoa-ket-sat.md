@@ -3,6 +3,10 @@ Két sắt từ lâu đã đóng vai trò vô cùng quan trọng trong đời s�
 
 Dưới đây chúng tôi xin hướng dẫn cách mở két sắt két bạc nhanh nhất.
 Sản phẩm két sắt ngày nay luôn đa dạng với nhiều loại khác nhau, và được ưa chuộng sử dụng rất phổ biến nhằm đảm bảo an toàn cho tài sản, giấy tờ quan trọng của gia đình, văn phòng, công ty, cửa hàng không bị trộm cắp, hư hỏng do cháy nổ. Nhưng bên cạnh đó mỗi loại két sắt đều có hệ thống ổ khóa khác nhau làm sao để bạn có thể mở khóa két sắt các loại một cách nhanh nhất, mang lại hiệu quả an toàn nhất có thể.
+* [Két sắt loại nào tốt](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-loai-nao-tot/)
+* [Hướng dẫn mở khóa két sắt các loại](https://github.com/ketsathanoi/ket-chong-chay/wiki/huong-dan-mo-khoa-ket-sat/)
+* [Tư vấn chọn mua két sắt cao cấp cho gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/tu-van-chon-mua-ket-sat-cao-cap-cho-gia-dinh/)
+* [Mua két sắt khách sạn cần những tiêu chí gì](https://github.com/ketsathanoi/ket-chong-chay/wiki/mua-ket-sat-khach-san-can-nhung-tieu-chi-gi0)
 
 Hướng dẫn mở khóa két sắt các loại
 

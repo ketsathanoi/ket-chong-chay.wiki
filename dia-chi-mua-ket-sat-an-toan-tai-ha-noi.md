@@ -1,6 +1,10 @@
 [Địa chỉ mua két sắt an toàn tại hà nội](https://ketsathanoi.com/tin-tuc/dia-chi-mua-ket-sat-an-toan-tai-ha-noi)
 Dòng két sắt an toàn hiện nay đang được phân phối nhiều trên thị trường, đa dạng về kiểu dáng, mẫu mã và kiểu khóa... luôn mang lại cho quý khách hàng có nhiều sự lựa chọn cho gia đình mình.
-
+* [Cách phân biệt két sắt thật và két sắt giả](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-phan-biet-ket-sat-that-va-gia/)
+* [Lý do nên chọn mua két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/ly-do-nen-chon-mua-ket-sat-cao-cap/)
+* [Két sắt khóa cơ là gì có tính năng gì nổi bật](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khoa-co-la-gi-co-tinh-nang-gi-noi-bat/)
+* [Cách chọn mua két sắt tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-chon-mua-ket-sat-tai-ha-noi/)
+* [Địa chỉ mua két sắt an toàn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/dia-chi-mua-ket-sat-an-toan-tai-ha-noi/)
 Nhưng bên cạnh đó cũng có nhiều mẫu két sắt được quảng cáo tràn lan là an toàn nhưng thực sự có an toàn hay không? thì đó lại là câu hỏi của nhiều hộ gia đình quan tâm đến. Mỗi một sản phẩm khi lựa chọn mua khách hàng đều quan tâm đến tính năng an toàn, tiện ích và bảo vệ được tài sản của gia đình mình an toàn tuyệt đối.
 
 Vậy làm sao để lựa chọn được địa chỉ mua két sắt an toàn tại hà nội giá rẻ uy tín nhất thì bạn hãy đến với két sắt cao cấp là công ty sản xuất két sắt có độ uy tín hàng đầu tại việt nam.

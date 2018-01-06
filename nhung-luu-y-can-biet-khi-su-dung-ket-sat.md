@@ -3,6 +3,12 @@ Két sắt két bạc đã trở thành yếu tố không thể thiếu trong c�
 
 Két sắt két bạc bảo vệ những tài sản của bạn và chắc chắn bạn nên chú ý tới Những lưu ý cần biết khi sử dụng két sắt két bạc sau đây khi sử dụng két an toàn.
 
+* [Top 5 Sản phẩm két sắt tốt nhất dành cho gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/top-5-san-pham-ket-sat-tot-nhat-danh-cho-gia-dinh/)
+* [Các vấn đề cần chú ý khi sử dụng két sắt an toàn](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-van-de-can-chu-y-khi-su-dung-ket-sat-an-toan/)
+* [Làm sao để mở két sắt két bạc mini khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/lam-sao-de-mo-ket-sat-ket-bac-mini-khoa-co/) 
+* [Những lưu ý cần biết khi sử dụng két sắt két bạc](https://github.com/ketsathanoi/ket-chong-chay/wiki/nhung-luu-y-can-biet-khi-su-dung-ket-sat/)
+
+
 Cần phải đặt mã két sắt két bạc có tính cá nhân hóa
 Sử dụng mật khẩu cá nhân cho Két sắt két bạc. Nhiều người nghĩ rằng giữ tiền, sự giàu có trong két sắt không có gì phải sợ. Kết quả là, nhiều người sử dụng các phím đơn giản để khóa két sắt, chẳng hạn như khóa phím, mà không sử dụng mật khẩu, làm giảm đáng kể sự an toàn của sản phẩm két.
 

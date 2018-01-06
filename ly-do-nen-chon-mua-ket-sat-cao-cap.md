@@ -2,7 +2,11 @@
 Hiện nay nạn đang có nhu cầu tìm mua một chiếc két sắt để sử dụng cho gia đình,văn phòng, khách sạn, ngân hàng…nhưng bạn đang phân vân chưa biết  nên mua két sắt ở đâu vì khả năng tài chính của bạn hạn hẹp? trong khi bạn đang muốn sở hữu  chiếc két sắt với đầy đủ các tính năng an toàn, bền đẹp và tiện lợi và dễ dàng sử dụng?
 
 Bạn hãy đến với két sắt cao cấp có thể đó sẽ là một lựa chon tuyệt vời cho bạn và gia đình bạn. Với những gợi ý sau đây của chúng tôi liệu có thể giúp bạn giải đáp những thắc mắc trên? Hãy thử xem nó có giúp ích cho bạn được không nhé.
-
+* [Cách phân biệt két sắt thật và két sắt giả](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-phan-biet-ket-sat-that-va-gia/)
+* [Lý do nên chọn mua két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/ly-do-nen-chon-mua-ket-sat-cao-cap/)
+* [Két sắt khóa cơ là gì có tính năng gì nổi bật](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khoa-co-la-gi-co-tinh-nang-gi-noi-bat/)
+* [Cách chọn mua két sắt tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-chon-mua-ket-sat-tai-ha-noi/)
+* [Địa chỉ mua két sắt an toàn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/dia-chi-mua-ket-sat-an-toan-tai-ha-noi/)
 NHÀ MÁY KÉT SẮT KÉT BẠC CAO CẤP HÀNG ĐẦU TẠI VIỆT NAM
 
 Mua két sắt cao cấp nên chú ý đến điều sau

@@ -1,6 +1,10 @@
 [Cách chọn mua két sắt tại hà nội](https://ketsathanoi.com/tin-tuc/cach-chon-mua-ket-sat-tai-ha-noi)
 Két sắt hiện nay đang là dòng sản phẩm bán chạy nhất trên thị trường với đa dạng về mẫu mã, kiểu dáng... bởi vì việc lựa chọn tối ưu cho việc đảm bảo an toàn cho tài sản, những giấy tờ quan trọng của các hộ gia đình, cơ quan, công ty...
-
+* [Cách phân biệt két sắt thật và két sắt giả](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-phan-biet-ket-sat-that-va-gia/)
+* [Lý do nên chọn mua két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/ly-do-nen-chon-mua-ket-sat-cao-cap/)
+* [Két sắt khóa cơ là gì có tính năng gì nổi bật](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khoa-co-la-gi-co-tinh-nang-gi-noi-bat/)
+* [Cách chọn mua két sắt tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-chon-mua-ket-sat-tai-ha-noi/)
+* [Địa chỉ mua két sắt an toàn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/dia-chi-mua-ket-sat-an-toan-tai-ha-noi/)
 Mỗi loại két sắt đều có các tính năng khác nhau, ổ khóa, kích thước và thương hiệu khác nhau sẽ khiến cho nhiều khách hàng băn khoăn không biết nên lựa chọn mua két sắt nào tốt nhất để đảm bảo an toàn cho tài sản của cả gia đình, không bị hư hỏng và trộm cắp.
 Xem thêm các sản phẩm thương hiệu [HOMESUN](https://ketsathanoi.com/) - loại sản phẩm [két sắt khách sạn](https://ketsathanoi.com/san-pham/ket-sat-khach-san)   
 Chọn mua két sắt tại hà nội cần chú ý đến những yếu tố sau

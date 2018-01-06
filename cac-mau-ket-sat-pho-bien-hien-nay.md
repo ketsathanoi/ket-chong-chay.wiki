@@ -1,6 +1,9 @@
 [Các mẫu két sắt phổ biến hiện nay](https://ketsathanoi.com/tin-tuc/mau-ket-sat-pho-bien-nhat-hien-nay)
 Thị trường két sắt ngày nay rất đa dạng về kiểu dáng, mẫu mã, kích thước. Chính vì vậy tùy theo từng mục đích sử dụng mà chúng ta có thể chia két sắt thành những mẫu cơ bản như sau: két sắt gia đình, két sắt văn phòng, két sắt ngân hàng, két sắt khách sạn.
-
+* [Tư vấn sử dụng và bảo quản két sắt vân tay](https://github.com/ketsathanoi/ket-chong-chay/wiki/tu-van-su-dung-va-bao-quan-ket-sat-van-tay/)
+* [Những lưu ý khi sử dụng két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/nhung-luu-y-khi-su-dung-ket-sat-cao-cap/)
+* [Nguyên tắc chọn mua két sắt chính hãng](https://github.com/ketsathanoi/ket-chong-chay/wiki/nguyen-tac-chon-mua-ket-sat-chinh-han/) 
+* [Các mẫu két sắt phổ biến hiện nay](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-mau-ket-sat-pho-bien-hien-nay/)
 Mỗi loại két sắt đều có những tính năng và ưu điểm khác nhau, bởi vì thế mà mỗi một khách hàng đều có nhu cầu sử dụng khác nhau, nên bạn có được nhiều sự lựa chọn cho mục đích sử dụng sao hợp lý nhất
 
 Sau đây két sắt cao cấp sẽ đưa ra cho bạn một số tính năng cơ bản của các dòng két sắt phổ biến giúp cho bạn hiểu dõ hơn về từng dòng két sắt.

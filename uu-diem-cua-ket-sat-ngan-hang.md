@@ -5,6 +5,12 @@ Tuy nhiên thì các ngân hàng vẫn nên cảnh giác với các tên trộm.
 
 Với xu hướng thiết kế an toàn đến từng góc cạnh, hiện nay két sắt két bạc ngân hàng được các nhà sản xuất nghiên cứu và thiết kế tỉ mỉ, chi tiết và được làm bằng các nguyên liệu cao cấp để đảm bảo tuyệt mật.
 
+* [Ưu điểm của két sắt két bạc ngân hàng](https://github.com/ketsathanoi/ket-chong-chay/wiki/uu-diem-cua-ket-sat-ngan-hang/)
+* [Đặc trưng của két sắt két bạc mini khóa điện tử](https://github.com/ketsathanoi/ket-chong-chay/wiki/dac-trung-cua-ket-sat-mini-khoa-dien-tu/)
+* [Lựa chọn vị trí đặt két sắt để tránh hỏa hoạn](https://github.com/ketsathanoi/ket-chong-chay/wiki/lua-chon-vi-tri-dat-ket-sat-de-tranh-hoa-hoan/)
+* [Đặt vật phẩm phong thủy trong két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/dat-vat-phong-thuy-trong-ket-sat/)
+
+
 Các két sắt két bạc ngân hàng được thiết kế theo công nghệ của Thụy Sĩ do đây là nước có nền kinh tế ngân hàng hàng đầu thế giới, vì vậy độ an toàn tuyệt mật của các ngân hàng ở đây là tuyệt đối hiện nay.
 
 Xem thêm các mẫu két sắt chống cháy cao cấp tại: [https://ketsathanoi.com/san-pham/ket-sat-chong-chay](https://ketsathanoi.com/san-pham/ket-sat-chong-chay) => Liên hệ với chúng tôi theo số hotline 098 2770404  

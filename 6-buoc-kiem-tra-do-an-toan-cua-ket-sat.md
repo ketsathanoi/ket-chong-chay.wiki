@@ -11,6 +11,12 @@ Có một hệ thống báo động chống trộm và một hệ thống sơ t�
 Xem thêm các sản phẩm thương hiệu [HOMESUN](https://ketsathanoi.com/) - loại sản phẩm [két sắt khách sạn](https://ketsathanoi.com/san-pham/ket-sat-khach-san)   
 - Các két lớn sẽ được an toàn hơn so với két nhỏ vì chúng làm cho các tên trộm ăn cắp két sắt. Tuy nhiên, bây giờ các thủ thuật của họ ngày càng phức tạp, họ sẽ ăn cắp tài sản trong két an toàn tại chỗ để an toàn an toàn nên có nhiều tính năng hơn trên các tính năng.
 
+* [6 bước kiểm tra độ an toàn của két sắt](https://github.com/ketsathanoi/ket-chong-chay/wiki/6-buoc-kiem-tra-do-an-toan-cua-ket-sat)
+* [Cách nhận biết két sắt kém chất lượng](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-nhan-biet-ket-sat-kem-chat-luong)
+* [Cách sử dụng két sắt khóa cơ](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-su-dung-ket-sat-khoa-co/)
+* [Két sắt khách sạn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khach-san-tai-ha-noi/)
+
+
 Mặc dù sản phẩm đa dạng về thiết kế, mô hình, tính năng cũng như các nhà sản xuất, lựa chọn két an toàn cho tiền và vật có giá trị trong nhà là tương đối dễ dàng. Bạn chỉ cần tham khảo 6 bước kiểm tra độ an toàn của két sắt dưới đây mà có thể dễ dàng chọn mua két an toàn và thích hợp.
 
 hình ảnh sản phẩm Két sắt két bạc văn phòng KS80N Brown - Series E Vietnam

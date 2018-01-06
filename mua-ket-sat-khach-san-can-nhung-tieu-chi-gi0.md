@@ -2,6 +2,11 @@
 Thị trường két sắt luôn đa dạng với nhiều loại két sắt khác nhau như két chống cháy, két an toàn, két khách sạn, két ngân hàng.... tùy theo từng nhu cầu sử dụng của mỗi khách hàng khác nhau vì vậy bạn sẽ chọn dòng két khác nhau phù hợp với mục đích sử dụng của mình.
 
 Ngày nay nhu cầu của các khách sạn đang có xu hướng sử dụng két sắt khách sạn để đảm bảo an toàn tài sản cùng nhiều giấy tờ quan trọng khác của khách hàng. Vậy khi chọn mua két sắt khách sạn cần những tiêu chí gì? Hãy cùng Két sắt cao cấp đi tìm hiểu nhé 
+* [Két sắt loại nào tốt](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-loai-nao-tot/)
+* [Hướng dẫn mở khóa két sắt các loại](https://github.com/ketsathanoi/ket-chong-chay/wiki/huong-dan-mo-khoa-ket-sat/)
+* [Tư vấn chọn mua két sắt cao cấp cho gia đình](https://github.com/ketsathanoi/ket-chong-chay/wiki/tu-van-chon-mua-ket-sat-cao-cap-cho-gia-dinh/)
+* [Mua két sắt khách sạn cần những tiêu chí gì](https://github.com/ketsathanoi/ket-chong-chay/wiki/mua-ket-sat-khach-san-can-nhung-tieu-chi-gi0)
+
 
 Lựa chọn két sắt khách sạn theo mẫu mã 
 Lựa chọn két sắt khách sạn có những yếu tố đầu tiên thu hút được khách hàng đó chính là mẫu mã một chiếc két sắt khách sạn . Nhưng bên cạnh đó với những dòng chiếc két sắt khách sạn có màu sắc sặc sỡ như đỏ, xanh, vàng… thường là những két sắt giả, kém chất lượng. Nếu để ý bạn có thể thấy lớp sơn sẽ không được bóng mịn, dễ bong tróc, có thể dễ dàng bị oxi hóa trong không khí. Đặc biệt hơn đối với dòng két sắt khách sạn kém chất lượng nay sẽ không đảm bảo có thể sử dụng được trong điều kiện cháy nổ

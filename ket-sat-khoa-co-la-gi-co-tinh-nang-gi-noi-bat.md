@@ -1,6 +1,10 @@
 [Két sắt khóa cơ là gì có tính năng gì nổi bật](https://ketsathanoi.com/tin-tuc/ket-sat-khoa-co-la-gi-co-tinh-nang-gi-noi-bat)
 Ngày nay sản phẩm két sắt đa phần lớn được nhiều khách hàng lựa chọn sử dụng, mỗi loại két sắt đều có loại khóa khác nhau như két sắt khóa điện tử, khóa đổi mã, khóa vân tay, khóa cơ, thì cũng có một phần không nhỏ khách hàng lựa chọn sản phẩm khóa cơ, vì vậy có những lý do gì khiến cho một lượng khách hàng vẫn luôn tin dùng khóa cơ như vậy? 
-
+* [Cách phân biệt két sắt thật và két sắt giả](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-phan-biet-ket-sat-that-va-gia/)
+* [Lý do nên chọn mua két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/ly-do-nen-chon-mua-ket-sat-cao-cap/)
+* [Két sắt khóa cơ là gì có tính năng gì nổi bật](https://github.com/ketsathanoi/ket-chong-chay/wiki/ket-sat-khoa-co-la-gi-co-tinh-nang-gi-noi-bat/)
+* [Cách chọn mua két sắt tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/cach-chon-mua-ket-sat-tai-ha-noi/)
+* [Địa chỉ mua két sắt an toàn tại hà nội](https://github.com/ketsathanoi/ket-chong-chay/wiki/dia-chi-mua-ket-sat-an-toan-tai-ha-noi/)
 Sau đây két sắt cao cấp sẽ đưa ra cho bạn một số tính năng tối ưu nhất của sản phẩm két sắt khóa cơ đang được nhiều khách hàng thịnh hành lựa chọn sử dụng nhất hiện nay. vậy chúng ta hãy cùng đi tìm hiểu xem két sắt khóa cơ là gì? có tính năng gì nổi bật nhé.
 
 Tính năng an toàn của két sắt khóa cơ

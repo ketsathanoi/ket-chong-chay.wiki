@@ -5,7 +5,10 @@ Sản phẩm két sắt cao cấp đang dần trở nên phổ biến trong các
 Xem thêm các sản phẩm thương hiệu [HOMESUN](https://ketsathanoi.com/) - loại sản phẩm [két sắt khách sạn](https://ketsathanoi.com/san-pham/ket-sat-khach-san)   
 Sử dụng két sắt cao cấp có những điều gì cần chú ý
 Sau đây là một số điều cần chú ý khi bạn sử dụng két sắt cao cấp luôn hiệu quả đem lại sự an toàn cho tài sản, giấy tờ quan trọng của gia đình, công ty, văn phòng... Bên cạnh đó còn đem lại hiệu quả cao về độ bền theo thời gian sử dụng.
-
+* [Tư vấn sử dụng và bảo quản két sắt vân tay](https://github.com/ketsathanoi/ket-chong-chay/wiki/tu-van-su-dung-va-bao-quan-ket-sat-van-tay/)
+* [Những lưu ý khi sử dụng két sắt cao cấp](https://github.com/ketsathanoi/ket-chong-chay/wiki/nhung-luu-y-khi-su-dung-ket-sat-cao-cap/)
+* [Nguyên tắc chọn mua két sắt chính hãng](https://github.com/ketsathanoi/ket-chong-chay/wiki/nguyen-tac-chon-mua-ket-sat-chinh-han/) 
+* [Các mẫu két sắt phổ biến hiện nay](https://github.com/ketsathanoi/ket-chong-chay/wiki/cac-mau-ket-sat-pho-bien-hien-nay/)
 Những lưu ý khi sử dụng két sắt cao cấp
 
 Nên đặt mật khẩu cho két sắt
